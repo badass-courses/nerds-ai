@@ -51,14 +51,14 @@
     "demo:rag": "node build/scripts/typed/test_rag.js"
   },
   "dependencies": {
-    "@langchain/anthropic": "^0.1.16",
-    "@langchain/community": "^0.0.53",
-    "@langchain/google-genai": "^0.0.12",
-    "@langchain/openai": "^0.0.28",
-    "@langchain/pinecone": "^0.0.4",
+    "@langchain/anthropic": "^1.4.0",
+    "@langchain/community": "^1.1.28",
+    "@langchain/google-genai": "^2.1.31",
+    "@langchain/openai": "^1.4.7",
+    "@langchain/pinecone": "^1.0.3",
     "@pinecone-database/pinecone": "^2.2.0",
     "dotenv": "^16.4.5",
-    "langchain": "^0.1.36",
+    "langchain": "^1.4.2",
     "neo4j-driver": "^5.21.0",
     "tslib": "~2.6",
     "zod": "^3.23.4"
